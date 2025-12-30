@@ -1,0 +1,49 @@
+# Global
+*.log
+logs
+
+# Node
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Hardhat / Solidity build artifacts
+backend/artifacts/
+backend/cache/
+backend/coverage/
+backend/types/
+backend/typechain/
+backend/gas-report.txt
+backend/ignition/deployments/chain-*
+
+# Env files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Frontend build output
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+
+# Generated contract files (copied from backend)
+frontend/src/contract/
+!frontend/src/contract/README.md
+frontend/src/contract/deployment.json
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
